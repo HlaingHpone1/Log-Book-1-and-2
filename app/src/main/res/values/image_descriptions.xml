@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Image Descriptions -->
+    <string name="image_1_title">Geometric Circles</string>
+    <string name="image_1_description">A beautiful composition of concentric circles in purple and teal. This artwork represents the harmony of geometric forms, featuring concentric circles that create a mesmerizing visual effect. The purple and teal color scheme evokes a sense of tranquility and balance, while the mathematical precision of the circles reflects the beauty found in structured design.</string>
+    
+    <string name="image_2_title">Colorful Squares</string>
+    <string name="image_2_description">Vibrant layered squares creating a modern abstract pattern. A dynamic composition of overlapping squares in various vibrant colors. This piece explores the relationship between color and form, creating depth through layering. The bold color palette energizes the viewer while the geometric structure provides visual stability.</string>
+    
+    <string name="image_3_title">Starry Night</string>
+    <string name="image_3_description">An elegant star design with blue and light blue tones. Inspired by celestial beauty, this star-shaped design captures the essence of a peaceful night sky. The gradient from deep blue to light blue creates a sense of depth and movement, while the star form symbolizes hope and guidance.</string>
+    
+    <string name="image_4_title">Sunset Rings</string>
+    <string name="image_4_description">Warm orange and yellow concentric circles resembling a sunset. This warm-toned composition evokes the beauty of a sunset with its concentric rings in orange and yellow. The circular forms represent the cyclical nature of time and the eternal beauty of natural phenomena. The warm colors create a sense of comfort and nostalgia.</string>
+    
+    <string name="image_5_title">Purple Gradient</string>
+    <string name="image_5_description">Rich purple tones creating a sophisticated layered effect. A sophisticated exploration of purple tones, this piece demonstrates the power of monochromatic color schemes. The layered squares create depth and complexity while maintaining visual harmony. Purple represents creativity, luxury, and spiritual awareness.</string>
+    
+    <string name="image_6_title">Rainbow Harmony</string>
+    <string name="image_6_description">A vibrant composition featuring concentric circles in rainbow colors. This energetic piece celebrates the full spectrum of colors in a harmonious circular arrangement. Each ring represents a different aspect of life\'s journey, from the inner core of personal growth to the outer rings of worldly experiences. The rainbow colors symbolize diversity, hope, and joy.</string>
+    
+    <string name="image_7_title">Ocean Depths</string>
+    <string name="image_7_description">Cool blue tones creating a layered underwater effect. Inspired by the depths of the ocean, this composition uses various shades of blue to create a sense of depth and mystery. The layered squares represent different ocean levels, from the surface light to the deep, dark abyss. Blue symbolizes calm, depth, and infinite possibilities.</string>
+    
+    <!-- Fallback messages -->
+    <string name="no_description_available">No description available for this image.</string>
+    <string name="description_panel_title">Image Information</string>
+</resources>
